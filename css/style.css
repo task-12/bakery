@@ -1,0 +1,203 @@
+*{
+    box-sizing: border-box;
+
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.container{
+   margin: 50px;
+}
+
+/*section one*/
+.hero{
+    background-image:url(../image/drew-coffman-1872.jpg);
+    height: 100vh;
+    background-position: center;
+    padding: 0px;
+}
+.contact{
+   overflow: auto;
+}
+.navbar{
+    padding-inline:150px;
+    padding-top: 20px;
+    position: fixed;
+    background-color:antiquewhite;
+}
+.logo{
+    text-decoration: none;
+    margin-right: 500px;
+}
+.logo img{
+    width: 180px;
+    float: left;
+    margin-right: 500px;
+}
+.links li{
+    float: left;
+    margin-left: 20px;
+    list-style-type: none;
+}
+.links li a{
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+}
+.links li a:hover{
+    color:yellowgreen;
+}
+.title{
+    text-align: center;
+    margin-top: 250px;
+    color: white;
+    font-size: larger;
+    font-weight: 100;
+}
+.button{
+    padding: 30px;
+}
+.button a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    border: 2px solid white;
+    margin-left: 20px;
+}
+.button a:hover{
+    transition: 0.5s;
+    background-color: white;
+    color: black;
+}
+.clearfix{
+    clear: both;
+}
+
+/*section two*/
+.Who-we-are{
+    background-color:#fff;
+}
+.Who-we-are .container{
+    display: flex;
+    align-items: center;
+}
+.image{
+    width: 45%;
+    display: inline-block;
+}
+.image img{
+    width: 100%;
+}
+.txt{
+    width: 45%;
+    display: inline-block;
+    margin-left: 50px;
+}
+
+.icone i{
+    color: #8e7754;
+    align-items: center;
+    display: inline-block;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    padding-left: 3px;
+    font-size: 20px;
+    border-radius: 50%;
+}
+.icone p{
+    display: inline-block;
+}
+/*section three*/
+.Our-Location{
+    background-color: #f8f8f8;
+}
+.Our-Location .container{
+    display: flex;
+    align-items: center;
+}
+.Our-Location .container .txt{
+    width: 45%;
+    padding-right: 50px;
+}
+.Our-Location .container .image{
+    width: 45%;
+}
+.Our-Location .container .image img{
+    width: 100%;
+}
+/*section four*/
+.Our-Baking{
+    background: #fff;
+}
+.Our-Baking .container .text{
+    text-align: center;
+}
+.Our-Baking .container .cards .card{
+    width: 33%;
+    float: left;
+    padding: 20px;
+    text-align: center;
+}
+.clearfix{
+    clear:left;
+}
+.card img{
+    width: 100%;
+}
+
+/*section five*/
+.Contact-Information{
+    background-color: #f8f8f8;
+}
+.Contact-Information .container{
+    display: flex;
+    align-items: center;
+}
+.map{
+    width: 45%;
+    float: right;
+}
+/*section end*/
+.end{
+    background-color: #403d38;
+}
+.end .container .groups .group{
+    width: 25%;
+    float: left;
+    padding: 20px;
+}
+.end .container .group i{
+    float: left;
+}
+.clearfix{
+    clear: both;
+}
+.item{
+    background-color: #353330;
+}
+.item img{
+    padding-left: 450px;
+}
+.item p{
+    padding-left: 500px;
+}
+.z{
+    margin-left: 550px;
+    font-size: 30px;
+    color: #8c8a86;
+}
+.z .fa-facebook:hover{
+    color: blue;
+}
+.z .fa-google-plus:hover{
+    color: red;
+}
+.z .fa-linkedin:hover{
+    color: blue;
+}
+.z .fa-twitter:hover{
+    color: blue;
+}
